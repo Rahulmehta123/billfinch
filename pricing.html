@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing · Billfinch</title>
+  <meta name="description" content="Sample pricing for Billfinch, a fictional GST invoicing product: three plans, monthly or yearly, and a plan finder. A concept website by Secorica.">
+  <meta name="theme-color" content="#0B1424">
+  <meta property="og:title" content="Pricing · Billfinch">
+  <meta property="og:description" content="Sample pricing for Billfinch, a fictional GST invoicing product: three plans, monthly or yearly, and a plan finder. A concept website by Secorica.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="pricing">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="notice">Billfinch is a fictional product: a concept website by <a href="https://secorica.com" rel="noopener">Secorica</a>. Businesses, prices and figures are samples, and nothing you type leaves your browser.</p>
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" aria-label="Billfinch, home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#C8F03C"/><path d="M9 27c0-7.5 5.6-13 13-13 3.4 0 6 1.4 7.4 3.6L34 17l-3.4 3.6C30.4 27 25.4 31 19 31H9z" fill="#0B1424"/><path d="M13 31l-3 4M18 31l-1.5 4" stroke="#0B1424" stroke-width="2" stroke-linecap="round"/><circle cx="25.5" cy="19.5" r="1.6" fill="#C8F03C"/></svg><span>Billfinch</span></a>
+      <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="features.html">Invoice builder</a></li><li><a href="dashboard.html">Dashboard demo</a></li><li><a href="pricing.html" aria-current="page">Pricing</a></li></ul>
+      <div class="nav-tools"><a class="btn btn-lime btn-sm" href="features.html">Make an invoice</a></div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open the menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="page-hero" style="text-align:center">
+      <div class="wrap">
+        <span class="kicker">Pricing</span>
+        <h1 style="font-size:clamp(2.4rem,5vw,4rem)">Pay for the plan, <span class="mark">not per invoice</span></h1>
+        <p class="lead" style="margin-inline:auto">Start free and move up when you need reminders and more people. These are sample prices for a concept, before 18% GST.</p>
+      </div>
+    </section>
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="billing">
+          <div class="seg" role="group" aria-label="Billing period">
+            <button type="button" data-period="month" aria-pressed="true">Monthly</button>
+            <button type="button" data-period="year" aria-pressed="false">Yearly</button>
+          </div>
+          <span class="save">Yearly: 2 months free</span>
+        </div>
+        <div class="plans">
+          <article class="plan" data-plan="starter">
+            <div><h2 style="font-size:1.3rem">Starter</h2><p class="muted" style="margin-top:4px">For your first invoices.</p></div>
+            <p><span class="price" data-price-month="0" data-price-year="0">₹0</span> <small class="muted" data-per>per month</small></p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>10 invoices a month</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1 person</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>CGST, SGST and IGST worked out</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Print or save as PDF</span></li></ul>
+            <a class="btn btn-ghost btn-block" href="features.html">Try the builder</a>
+          </article>
+          <article class="plan pick" data-plan="growth">
+            <span class="badge">Recommended</span>
+            <div><h2 style="font-size:1.3rem">Growth</h2><p class="muted" style="margin-top:4px">For a business that sends invoices every week.</p></div>
+            <p><span class="price" data-price-month="499" data-price-year="4990">₹499</span> <small data-per>per month</small></p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unlimited invoices</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Up to 3 people</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>WhatsApp and email reminders</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Receivables dashboard</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Your logo on every invoice</span></li></ul>
+            <a class="btn btn-lime btn-block" href="dashboard.html">See the dashboard</a>
+          </article>
+          <article class="plan" data-plan="business">
+            <div><h2 style="font-size:1.3rem">Business</h2><p class="muted" style="margin-top:4px">For teams and more than one GSTIN.</p></div>
+            <p><span class="price" data-price-month="1299" data-price-year="12990">₹1,299</span> <small class="muted" data-per>per month</small></p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Everything in Growth</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Up to 10 people, ₹149 a month for each extra</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Several GSTINs and branches</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Roles and approvals</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Export for your accountant</span></li></ul>
+            <a class="btn btn-ghost btn-block" href="features.html">Try the builder</a>
+          </article>
+        </div>
+        <p class="hint" style="text-align:center;margin-top:18px">Sample prices for this concept, shown before 18% GST. Nothing can be bought here.</p>
+      </div>
+    </section>
+
+    <section id="estimate" style="padding-top:0">
+      <div class="wrap">
+        <div class="panel" style="padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:center">
+          <div>
+            <span class="kicker">Plan finder</span>
+            <h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Which plan fits?</h2>
+            <div style="display:grid;gap:20px;margin-top:22px">
+              <div class="field"><label for="est-inv">Invoices a month: <b class="mono" id="est-inv-out">40</b></label><input type="range" id="est-inv" min="0" max="500" step="5" value="40" style="accent-color:var(--navy)"></div>
+              <div class="field"><label for="est-users">People who make invoices: <b class="mono" id="est-users-out">2</b></label><input type="range" id="est-users" min="1" max="20" step="1" value="2" style="accent-color:var(--navy)"></div>
+              <label style="display:flex;gap:10px;align-items:center;font-size:.95rem"><input type="checkbox" id="est-gstin" style="width:18px;height:18px;accent-color:var(--navy)"> We have more than one GSTIN</label>
+            </div>
+          </div>
+          <div class="card" style="background:var(--paper);border-style:dashed" aria-live="polite">
+            <p class="mono muted" style="font-size:.78rem;letter-spacing:.08em;text-transform:uppercase">Suggested plan</p>
+            <p style="font-size:2rem;font-weight:600;letter-spacing:-.03em;margin-top:6px" id="est-plan">Growth</p>
+            <p class="mono" style="font-size:1.1rem;margin-top:4px" id="est-price">₹499 per month</p>
+            <p class="muted" style="margin-top:10px" id="est-why"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><div><span class="kicker">Compare</span><h2>Everything in each plan</h2></div></div>
+        <div class="table-scroll">
+          <table class="compare">
+            <thead><tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col">Growth</th><th scope="col">Business</th></tr></thead>
+            <tbody id="compare"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><div><span class="kicker">Questions</span><h2>About pricing</h2></div></div>
+        <div class="faq">
+          <details open><summary>Are these real prices?</summary><p>No. Billfinch is a fictional product, and these are sample prices made for this concept website. Nothing can be bought here.</p></details>
+          <details><summary>Is GST included?</summary><p>In this concept, prices are shown before 18% GST, the way most software is sold to businesses in India.</p></details>
+          <details><summary>What does "2 months free" mean?</summary><p>Paying yearly costs ten times the monthly price, so you get twelve months for the price of ten.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Billfinch, home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#C8F03C"/><path d="M9 27c0-7.5 5.6-13 13-13 3.4 0 6 1.4 7.4 3.6L34 17l-3.4 3.6C30.4 27 25.4 31 19 31H9z" fill="#0B1424"/><path d="M13 31l-3 4M18 31l-1.5 4" stroke="#0B1424" stroke-width="2" stroke-linecap="round"/><circle cx="25.5" cy="19.5" r="1.6" fill="#C8F03C"/></svg><span>Billfinch</span></a>
+        <p style="margin-top:14px">GST invoices, reminders and receivables for small businesses in India.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <p><a href="features.html">Invoice builder</a><br><a href="dashboard.html">Dashboard demo</a><br><a href="pricing.html">Pricing</a></p>
+      </div>
+      <div>
+        <h2>Learn</h2>
+        <p><a href="index.html#how">How it works</a><br><a href="index.html#faq">Questions</a><br><a href="pricing.html#estimate">Which plan fits</a></p>
+      </div>
+      <div class="footer-note">
+        <h2>About this site</h2>
+        <p>Billfinch is a fictional product. Its features, prices, businesses, GSTINs and figures are samples made for this concept. The builder and dashboard run in your browser: nothing is sent, stored online or charged, and no message ever goes out. Designed and built by <a href="https://secorica.com" rel="noopener" style="text-decoration:underline">Secorica</a>.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span data-year>2026</span> Billfinch, a concept</span><span>Check GST rates for your own items with your accountant.</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

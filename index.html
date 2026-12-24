@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billfinch · GST invoices in a minute, paid in days</title>
+  <meta name="description" content="Billfinch is a fictional GST invoicing product: CGST, SGST or IGST worked out for you, the amount in words, and payment reminders. A concept website by Secorica.">
+  <meta name="theme-color" content="#0B1424">
+  <meta property="og:title" content="Billfinch · GST invoices in a minute, paid in days">
+  <meta property="og:description" content="Billfinch is a fictional GST invoicing product: CGST, SGST or IGST worked out for you, the amount in words, and payment reminders. A concept website by Secorica.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="notice">Billfinch is a fictional product: a concept website by <a href="https://secorica.com" rel="noopener">Secorica</a>. Businesses, prices and figures are samples, and nothing you type leaves your browser.</p>
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" aria-label="Billfinch, home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#C8F03C"/><path d="M9 27c0-7.5 5.6-13 13-13 3.4 0 6 1.4 7.4 3.6L34 17l-3.4 3.6C30.4 27 25.4 31 19 31H9z" fill="#0B1424"/><path d="M13 31l-3 4M18 31l-1.5 4" stroke="#0B1424" stroke-width="2" stroke-linecap="round"/><circle cx="25.5" cy="19.5" r="1.6" fill="#C8F03C"/></svg><span>Billfinch</span></a>
+      <ul class="nav-links" id="nav-links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="features.html">Invoice builder</a></li><li><a href="dashboard.html">Dashboard demo</a></li><li><a href="pricing.html">Pricing</a></li></ul>
+      <div class="nav-tools"><a class="btn btn-lime btn-sm" href="features.html">Make an invoice</a></div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open the menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="hero dark grid-bg">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="kicker">GST invoicing for small businesses</span>
+          <h1>Send a GST invoice in a minute. <span class="mark">Get paid</span> in days.</h1>
+          <p class="lead">Billfinch works out CGST and SGST or IGST from both GSTINs, writes the amount in words, and reminds clients on WhatsApp when a payment is late.</p>
+          <div class="hero-cta">
+            <a class="btn btn-lime" href="features.html">Make a sample invoice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-ghost" href="dashboard.html">See the dashboard</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>GSTIN checked as you type</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Print or save as PDF</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Works on your phone</li>
+          </ul>
+        </div>
+        <div>
+          <p class="sr-only">An example invoice fills itself in: ₹39,530 to Monsoon Bakers for three design jobs, with 9% CGST and 9% SGST, sent on WhatsApp, viewed and marked paid.</p>
+          <div class="live" id="live" aria-hidden="true">
+            <div class="live-head">
+              <div><b>Kestrel Print Studio</b><span class="mono muted" style="font-size:.76rem">GSTIN 29AAAAA0000A1ZY</span></div>
+              <div class="live-meta">TAX INVOICE<br>BF-0158<br><span data-today></span></div>
+            </div>
+            <div class="live-to"><span class="muted">Bill to</span><b id="lv-client"></b></div>
+            <div class="live-rows" id="lv-rows"></div>
+            <div class="live-tax">
+              <div><span>Taxable value</span><span id="lv-sub">₹0.00</span></div>
+              <div><span>CGST 9%</span><span id="lv-cgst">₹0.00</span></div>
+              <div><span>SGST 9%</span><span id="lv-sgst">₹0.00</span></div>
+            </div>
+            <div class="live-total"><span>Total</span><span id="lv-total">₹0</span></div>
+            <p class="live-words" id="lv-words"></p>
+            <div class="live-foot" style="flex-wrap:wrap;justify-content:flex-start">
+              <span class="chip" id="lv-sent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4.5A8 8 0 1112 20H4z"/></svg>Sent on WhatsApp</span>
+              <span class="chip" id="lv-viewed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Viewed</span>
+              <span class="chip" id="lv-paid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Paid</span>
+            </div>
+            <div class="stamp" id="lv-stamp">PAID</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head"><div><span class="kicker">How it works</span><h2>Three steps, and the last one is getting paid</h2></div></div>
+        <ol class="steps" style="list-style:none;margin:0;padding:0">
+          <li class="step reveal"><h3>Add your business once</h3><p>Your GSTIN, address, logo and bank details go in once, and every invoice uses them.</p></li>
+          <li class="step reveal"><h3>Make the invoice</h3><p>Pick the client, add the lines and the GST rate. The tax split, totals and amount in words fill themselves in.</p></li>
+          <li class="step reveal"><h3>Send it and get paid</h3><p>Share it on WhatsApp or email. If the due date passes, a polite reminder goes out in your words.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><div><span class="kicker">What it does</span><h2>The fiddly parts of GST, <span class="mark">done for you</span></h2></div></div>
+        <div class="bento">
+          <article class="tile span-3 reveal">
+            <h3>The right tax, every time</h3>
+            <p>Same state: CGST and SGST, split down the middle. Another state: IGST. Billfinch compares the two states and picks.</p>
+            <div class="tile-art">
+              <div class="seg" role="group" aria-label="Where the client is" style="margin-bottom:12px">
+                <button type="button" data-tax-demo="intra" aria-pressed="true">Client in Karnataka</button>
+                <button type="button" data-tax-demo="inter" aria-pressed="false">Client in Maharashtra</button>
+              </div>
+              <div class="tax-demo" id="tax-demo" aria-live="polite"></div>
+            </div>
+          </article>
+          <article class="tile span-3 ink reveal">
+            <h3>Reminders that sound like you</h3>
+            <p>Friendly first, firmer later. You choose the words and when they go, and you can stop them any time.</p>
+            <div class="tile-art"><div class="bubble">Hi Rangoli Events, a quick reminder that invoice BF-0150 for ₹47,200 is past its due date. You can pay by UPI or bank transfer. Thank you!<small>10:02 ✓✓</small></div></div>
+          </article>
+          <article class="tile span-2 reveal">
+            <h3>Amount in words, the Indian way</h3>
+            <p>Lakh and crore, not million. Type a number to try it.</p>
+            <div class="tile-art">
+              <label class="sr-only" for="words-in">Amount in rupees</label>
+              <input class="input mono" id="words-in" inputmode="decimal" value="112400" maxlength="13" autocomplete="off">
+              <p class="words" id="words-out" aria-live="polite" style="margin-top:10px"></p>
+            </div>
+          </article>
+          <article class="tile span-2 reveal">
+            <h3>GSTIN checked as you type</h3>
+            <p>A wrong check digit, or a state code that doesn't match the address, shows up before your client sees it.</p>
+            <div class="tile-art">
+              <label class="sr-only" for="gstin-in">Try a GSTIN</label>
+              <input class="input mono" id="gstin-in" value="29AAAAA0000A1ZY" maxlength="15" autocomplete="off" spellcheck="false" style="text-transform:uppercase">
+              <p class="hint" id="gstin-out" aria-live="polite" style="margin-top:8px"></p>
+            </div>
+          </article>
+          <article class="tile span-2 reveal">
+            <h3>Print it or save a PDF</h3>
+            <p>A clean A4 layout with your details, the tax by rate and your payment terms. Print from the builder, or save it as a PDF from the print window.</p>
+            <div class="tile-art"><a class="btn btn-ghost btn-sm" href="features.html">Open the builder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark">
+      <div class="wrap teaser">
+        <div>
+          <span class="kicker">Receivables</span>
+          <h2>Know who owes you, and since when</h2>
+          <p class="lead" style="margin:18px 0 28px">Every unpaid invoice, sorted by how late it is. Send a reminder from the same screen.</p>
+          <a class="btn btn-lime" href="dashboard.html">Open the dashboard demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="card" style="color:var(--navy)">
+          <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:end">
+            <div><h2>Outstanding</h2><p class="sub">Sample data</p></div>
+            <div class="hero-fig" id="teaser-total" style="font-size:clamp(2.2rem,4vw,3rem)">₹0</div>
+          </div>
+          <div class="chart" id="teaser-age" style="margin-top:18px"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head"><div><span class="kicker">Questions</span><h2>Before you ask</h2></div></div>
+        <div class="faq">
+          <details open><summary>Is Billfinch a real product?</summary><p>No. Billfinch is a concept website made by Secorica to show how a software product's site can work. The invoice builder and dashboard run in your browser with sample data, and nothing is sent anywhere.</p></details>
+          <details><summary>How does it choose between CGST and SGST or IGST?</summary><p>It compares the state code in your GSTIN with the place of supply. When they match, the tax is split equally into CGST and SGST. When they differ, the whole amount is charged as IGST.</p></details>
+          <details><summary>Which GST rates does the builder offer?</summary><p>0%, 3%, 5%, 18% and 40%, the slabs that apply since the September 2025 changes. It doesn't look up the rate for an item: check the rate for your HSN or SAC code.</p></details>
+          <details><summary>Can I print the invoice?</summary><p>Yes. The builder's Print button prints only the invoice on A4, and your browser's print window can save it as a PDF.</p></details>
+          <details><summary>Does it work on a phone?</summary><p>Every page works on a phone, including the builder, where the invoice preview sits below the form.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="cta dark grid-bg">
+          <h2>Try the invoice builder</h2>
+          <p class="lead">No sign-up: it's a demo that runs in your browser.</p>
+          <div class="hero-cta"><a class="btn btn-lime" href="features.html">Make a sample invoice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="pricing.html">See sample pricing</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Billfinch, home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#C8F03C"/><path d="M9 27c0-7.5 5.6-13 13-13 3.4 0 6 1.4 7.4 3.6L34 17l-3.4 3.6C30.4 27 25.4 31 19 31H9z" fill="#0B1424"/><path d="M13 31l-3 4M18 31l-1.5 4" stroke="#0B1424" stroke-width="2" stroke-linecap="round"/><circle cx="25.5" cy="19.5" r="1.6" fill="#C8F03C"/></svg><span>Billfinch</span></a>
+        <p style="margin-top:14px">GST invoices, reminders and receivables for small businesses in India.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <p><a href="features.html">Invoice builder</a><br><a href="dashboard.html">Dashboard demo</a><br><a href="pricing.html">Pricing</a></p>
+      </div>
+      <div>
+        <h2>Learn</h2>
+        <p><a href="index.html#how">How it works</a><br><a href="index.html#faq">Questions</a><br><a href="pricing.html#estimate">Which plan fits</a></p>
+      </div>
+      <div class="footer-note">
+        <h2>About this site</h2>
+        <p>Billfinch is a fictional product. Its features, prices, businesses, GSTINs and figures are samples made for this concept. The builder and dashboard run in your browser: nothing is sent, stored online or charged, and no message ever goes out. Designed and built by <a href="https://secorica.com" rel="noopener" style="text-decoration:underline">Secorica</a>.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span data-year>2026</span> Billfinch, a concept</span><span>Check GST rates for your own items with your accountant.</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
