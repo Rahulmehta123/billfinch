@@ -307,7 +307,7 @@ async function liveInvoice() {
     return;
   }
   const type = async (node, text, ms = 45) => { node.classList.add("caret"); for (let i = 1; i <= text.length; i++) { node.textContent = text.slice(0, i); await sleep(ms); } node.classList.remove("caret"); };
-  const count = (from, to, ms) => new Promise(res => { const t0 = performance.now(); const step = t => { const p = Math.min(1, (t - t0) / ms); setMoney(from + (to - from) * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(step); else res(); }; requestAnimationFrame(step); });
+  const count = (from, to, ms) => new Promise(res => { const t0 = performance.now(); const step = t => { const p = Math.min(1, Math.max(0, (t - t0) / ms)); setMoney(from + (to - from) * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(step); else res(); }; requestAnimationFrame(step); });
   live.classList.add("fade");
   for (;;) {
     while (document.hidden) await sleep(600);
